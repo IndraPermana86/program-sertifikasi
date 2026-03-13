@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Game Tracker</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🎮 Game Tracker</h1>
+        <p>Monitor progress gaming kamu dengan gaya modern</p>
+    </header>
+
+    <div class="form-card">
+        <div class="input-group">
+            <input type="text" id="nama" placeholder="Nama Game" autocomplete="off">
+            <input type="text" id="genre" placeholder="Genre" autocomplete="off">
+            <input type="number" id="progress" placeholder="Progres %" min="0" max="100">
+        </div>
+        <button onclick="tambahGame()" class="btn-add">Tambah Koleksi</button>
+    </div>
+
+    <div class="list-section">
+        <div class="list-header">
+            <h2>Library Saya</h2>
+            <span id="gameCount">0 Games</span>
+        </div>
+        <div id="gameList" class="game-grid">
+            </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
